@@ -1,0 +1,16 @@
+src/ui/ParkingManagementSystemUI.java
+src/ui/components/ParkingSpotButton.java
+src/ui/components/StatisticsPanel.java
+src/ui/components/NumericTextField.java
+src/enums/ParkingSpotStatus.java
+src/models/ParkingRecord.java
+src/models/StandardParkingSpot.java
+src/models/HandicapParkingSpot.java
+src/models/ParkingStatistics.java
+src/Main.java
+src/services/ParkingManagementService.java
+src/interfaces/ParkingManager.java
+src/interfaces/ParkingSpot.java
+src/database/DatabaseConnection.java
+src/dao/ParkingRecordDAO.java
+src/dao/impl/ParkingRecordDAOImpl.java
